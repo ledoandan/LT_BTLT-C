@@ -1,0 +1,7 @@
+D:\225\LT_C#\bai5\bin\Debug\bai5.exe.config
+D:\225\LT_C#\bai5\bin\Debug\bai5.exe
+D:\225\LT_C#\bai5\bin\Debug\bai5.pdb
+D:\225\LT_C#\bai5\obj\Debug\bai5.csproj.AssemblyReference.cache
+D:\225\LT_C#\bai5\obj\Debug\bai5.csproj.CoreCompileInputs.cache
+D:\225\LT_C#\bai5\obj\Debug\bai5.exe
+D:\225\LT_C#\bai5\obj\Debug\bai5.pdb
