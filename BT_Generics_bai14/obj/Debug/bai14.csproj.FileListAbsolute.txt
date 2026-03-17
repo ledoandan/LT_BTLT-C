@@ -1,0 +1,7 @@
+D:\225\LT_C#\BT_Generic collection\bai14\obj\Debug\bai14.csproj.AssemblyReference.cache
+D:\225\LT_C#\BT_Generic collection\bai14\obj\Debug\bai14.csproj.CoreCompileInputs.cache
+D:\225\LT_C#\BT_Generic collection\bai14\bin\Debug\bai14.exe.config
+D:\225\LT_C#\BT_Generic collection\bai14\bin\Debug\bai14.exe
+D:\225\LT_C#\BT_Generic collection\bai14\bin\Debug\bai14.pdb
+D:\225\LT_C#\BT_Generic collection\bai14\obj\Debug\bai14.exe
+D:\225\LT_C#\BT_Generic collection\bai14\obj\Debug\bai14.pdb
