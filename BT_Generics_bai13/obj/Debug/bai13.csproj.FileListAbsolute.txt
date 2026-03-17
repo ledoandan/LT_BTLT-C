@@ -1,0 +1,7 @@
+D:\225\LT_C#\bai13\bin\Debug\bai13.exe.config
+D:\225\LT_C#\bai13\bin\Debug\bai13.exe
+D:\225\LT_C#\bai13\bin\Debug\bai13.pdb
+D:\225\LT_C#\bai13\obj\Debug\bai13.csproj.AssemblyReference.cache
+D:\225\LT_C#\bai13\obj\Debug\bai13.csproj.CoreCompileInputs.cache
+D:\225\LT_C#\bai13\obj\Debug\bai13.exe
+D:\225\LT_C#\bai13\obj\Debug\bai13.pdb
